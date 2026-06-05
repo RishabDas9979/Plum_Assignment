@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+
+# Node
+node_modules/
+
+# Misc
+.DS_Store

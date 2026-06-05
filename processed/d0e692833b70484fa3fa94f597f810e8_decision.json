@@ -1,0 +1,1 @@
+{"claim_id": "EMP007", "decision": "REJECTED", "approved_amount": 0, "rejection_reasons": ["PRE_AUTH_MISSING"], "notes": "MRI requires pre-authorization for high-value claims", "confidence_score": 0.94}

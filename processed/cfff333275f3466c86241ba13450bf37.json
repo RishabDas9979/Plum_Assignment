@@ -1,0 +1,1 @@
+{"job_id": "cfff333275f3466c86241ba13450bf37", "status": "processed", "extracted": {"raw_text": "{\"member_id\": \"EMP004\", \"member_name\": \"Sneha Reddy\", \"treatment_date\": \"2024-10-25\", \"claim_amount\": 2000, \"documents\": {\"bill\": {\"consultation_fee\": 1500, \"medicines\": 500}}}"}}
